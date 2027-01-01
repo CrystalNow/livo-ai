@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-blush: #fdf2f0;
+  --color-blush-soft: #fff5f3;
+  --color-ink: #111113;
+  --color-obsidian: #0d0d10;
+  --color-violet-brand: #7d3fe8;
+  --color-magenta-brand: #b94cc4;
+  --color-coral-brand: #ef784c;
+  --color-peach-brand: #f68d53;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: #ffffff;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+.livo-outer-frame {
+  background: radial-gradient(circle at 12% 18%, #8142eb 0%, transparent 48%),
+    radial-gradient(circle at 88% 20%, #ec7451 0%, transparent 46%),
+    radial-gradient(circle at 75% 88%, #ef8e55 0%, transparent 52%),
+    radial-gradient(circle at 20% 88%, #8f47dc 0%, transparent 50%),
+    linear-gradient(115deg, #7c3fe8 0%, #c058b0 50%, #f1834d 100%);
+}
+
+.livo-text-gradient {
+  background: linear-gradient(92deg, #7e3ee8 0%, #bd57ae 52%, #f4864b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.livo-cta-outer {
+  background: linear-gradient(95deg, #7e3de8 0%, #c25db6 52%, #f3884e 100%);
+  box-shadow: 0 14px 28px -10px rgba(154, 72, 200, 0.45),
+    0 6px 14px -6px rgba(243, 136, 78, 0.35);
+}
+
+.livo-cta-inner {
+  background: linear-gradient(95deg, #884de8 0%, #c763ab 52%, #ea8456 100%);
+}
+
+.livo-pill-gradient {
+  background: linear-gradient(95deg, #7d3fe8 0%, #c75ab0 55%, #f07e4e 100%);
+}
+
+.livo-active-ring {
+  background: linear-gradient(135deg, #8244e8 0%, #df6d8a 52%, #f38a52 100%);
+}
+
+.livo-mockup-shadow {
+  box-shadow: 0 28px 60px -24px rgba(20, 14, 28, 0.16),
+    0 6px 20px -8px rgba(20, 14, 28, 0.06);
+}
+
+.livo-bubble-shadow {
+  box-shadow: 0 20px 44px -12px rgba(22, 16, 30, 0.14),
+    0 4px 12px -4px rgba(22, 16, 30, 0.06);
+}
+
+@keyframes wavePulse {
+  0%, 100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.waveform-bar {
+  transform-origin: center;
+}
+
+.waveform-playing .waveform-bar {
+  animation: wavePulse 1.15s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .waveform-playing .waveform-bar {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

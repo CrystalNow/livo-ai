@@ -1,0 +1,6 @@
+{
+  "name": "Livo AI",
+  "description": "AI analysis for real-time discussions. Livo AI records your meetings, recognizes who is speaking, and provides live recommendations without manual notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
